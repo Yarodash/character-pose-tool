@@ -1,0 +1,109 @@
+{
+ "id": "1217_163614",
+ "pose": "Тримає телефон обома руками й набирає текст великими пальцями.",
+ "auto": false,
+ "created": 1797521774.8013706,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521774.809505,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "cream beige ribbed sleeveless tank top",
+     "outfit_uk": "кремовий ребристий топ без рукавів",
+     "place_uk": "затишна домашня кухня",
+     "staging_uk": "Вид зверху з трьох чвертей, зблизька по пояс: дівчина трохи нахилена вперед, спина м'яко вигнута, голова схилена до плеча, а телефон лежить майже горизонтально біля талії, тож видно великі пальці на екрані. Лікті відведені від тіла, зап'ястя розслаблені, один палець торкається екрана, а другий завис над ним.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. High-angle view: the camera is above and in front of her and looks down at her, close, in a waist-up framing. Her whole head is inside the picture with space above it, and both hands and the phone are large and fully visible in the lower middle. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose and shoulders, a curvy figure with a narrow waist, and small stud earrings. Her body is turned about forty degrees to the side while she leans slightly forward, her back gently arched, one shoulder a little higher than the other, and her head tilted softly toward her shoulder. She holds a smartphone low in front of her waist with both hands, lying almost flat, the screen tilted up toward her. Her wrists are loose, the fingers of both hands curl softly around the sides of the phone, and both thumbs rest on the screen, one thumb mid-tap, the other hovering above it. Her elbows are held away from her waist, leaving air between arms and body. Both eyes look down at the phone screen, her eyelids lowered halfway, her eyebrows slightly raised, and her lips curved in a small amused smile. She wears a cream beige ribbed sleeveless tank top. She stands in a cosy home kitchen with warm wooden cabinets and soft golden daylight from a window, all softly blurred in rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose, small stud earrings, both eyes looking down at the phone screen, eyelids half lowered, eyebrows slightly raised, lips in a small amused smile. Her hands hold the phone low in front of her waist and both thumbs tap on the screen. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.026676,
+    "seconds": 15.8
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521790.6152918,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. High-angle view: the camera is above and in front of her and looks down at her, close, in a waist-up framing. Her whole head is inside the picture with space above it, and both hands and the phone are large and fully visible in the lower middle. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose and shoulders, a curvy figure with a narrow waist, and small stud earrings. Her body is turned about forty degrees to the side while she leans slightly forward, her back gently arched, one shoulder a little higher than the other, and her head tilted softly toward her shoulder. She holds a smartphone low in front of her waist with both hands, lying almost flat, the screen tilted up toward her. Her wrists are loose, the fingers of both hands curl softly around the sides of the phone, and both thumbs rest on the screen, one thumb mid-tap, the other hovering above it. Her elbows are held away from her waist, leaving air between arms and body. Both eyes look down at the phone screen, her eyelids lowered halfway, her eyebrows slightly raised, and her lips curved in a small amused smile. She wears a cream beige ribbed sleeveless tank top. She stands in a cosy home kitchen with warm wooden cabinets and soft golden daylight from a window, all softly blurred in rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.060398972,
+    "seconds": 21.8
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521812.4751565,
+    "good": true,
+    "score": 8,
+    "text": "Дівчина тримає телефон обома руками й дивиться на екран, великі пальці на екрані; анатомія та обличчя в нормі.",
+    "extra": "",
+    "usd": 0.004954,
+    "seconds": 3.6
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521816.112774,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 1814300300,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose, small stud earrings, both eyes looking down at the phone screen, eyelids half lowered, eyebrows slightly raised, lips in a small amused smile. Her hands hold the phone low in front of her waist and both thumbs tap on the screen. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 73.4
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521889.5429525,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 106 % від артів.",
+    "seconds": 0.5
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521890.0663376,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.1
+   }
+  ]
+ },
+ "character": "roxy",
+ "lora": "klein_800",
+ "kind": "pose",
+ "list": [],
+ "queued": false
+}

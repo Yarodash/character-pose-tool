@@ -1,0 +1,260 @@
+{
+ "id": "roxy_training",
+ "kind": "train",
+ "character": "roxy",
+ "steps": 800,
+ "auto": false,
+ "created": 1797450102.4824028,
+ "tries": {
+  "arts": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797450102.4824028,
+    "image": "arts.png",
+    "size": [
+     1568,
+     1520
+    ],
+    "usd": 0,
+    "text": "Артів: 30. Картинок у датасеті: 40."
+   }
+  ],
+  "look": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797450102.4824028,
+    "card": {
+     "name": "roxy",
+     "trigger": "ohwx_rxy",
+     "summary": "Young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, and a fair complexion with prominent freckles on her cheeks, nose, shoulders and chest. She has a curvy, busty figure with large breasts, a narrow waist and soft thighs. Her expression range is wide: shy blushing, surprised, cheerful, flirty. She often wears small stud earrings. The freckles and fiery orange waves are the most recognisable features.",
+     "style": "Semi-realistic anime/manhwa-style digital illustration with clean dark outlines, smooth glossy cel shading and soft highlights on skin and hair. Warm saturated colours, detailed painterly backgrounds, and sometimes comic effects (speed lines, sweatdrops). Proportions are mature and curvy with large eyes.",
+     "outfits": [
+      {
+       "id": "floral_sundress",
+       "description": "White floral-print sundress with thin spaghetti straps, plunging neckline, short skirt with a white bow tie at the side; white sneakers."
+      },
+      {
+       "id": "cream_tank_top",
+       "description": "Cream/beige ribbed sleeveless tank top, worn in a kitchen setting."
+      },
+      {
+       "id": "blue_denim_dress",
+       "description": "Blue sleeveless button-front denim-style dress with a plunging neckline and pleated short skirt; white strappy sandals."
+      },
+      {
+       "id": "striped_tee",
+       "description": "White short-sleeved T-shirt with black horizontal stripes, kitchen setting."
+      },
+      {
+       "id": "red_dress",
+       "description": "Red sleeveless short flared dress with corset-style bodice, lace-up back and bow straps; white socks and white sneakers."
+      }
+     ],
+     "drawing": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size.",
+     "line": "thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair",
+     "noun": "woman"
+    },
+    "usd": 0
+   }
+  ],
+  "captions": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797450102.4824028,
+    "captions": [
+     {
+      "file": "roxy_01.jpg",
+      "text": "Knees-up view at eye level. ohwx_rxy sits astride a red quad bike, torso leaning slightly, head tilted, looking at the viewer. Both arms reach down, hands together on the quad below the handlebar. Her left leg is bent alongside the seat. She smiles softly, lips parted. She wears a short white floral slip dress with thin straps. Sunny forest dirt track, a second red quad behind, cut off at the right. A speech bubble tail at the top."
+     },
+     {
+      "file": "roxy_02.jpg",
+      "text": "Waist-up front view from slightly below. ohwx_rxy rides a red quad bike, both arms stretched to the handlebars, hands gripping them, her right hand partly cut off by the frame. She looks up toward her right, mouth wide open, brows raised in shock, blushing. She wears a white floral dress with thin straps. Blurred daytime forest, black speed lines, a sweat drop on her left cheek, a floating purple flower, a whitish fade along the bottom."
+     },
+     {
+      "file": "roxy_03.jpg",
+      "text": "Thighs-up view from behind and to her right side. ohwx_rxy bends forward, hips pushed back, her right arm straight down, the hand cut off by the frame. She looks back over her right shoulder at the viewer with a gentle closed-lip smile and a blush. She wears a short white floral dress with thin straps and a side bow, dark underwear barely showing under the hem, and a small earring. Lush forest with ferns and flowers, soft sunbeams."
+     },
+     {
+      "file": "roxy_04.jpg",
+      "text": "Eye-level view from the thighs up, ohwx_rxy at the left, partly cut off by the frame. She sits on a red quad bike, head tilted, looking at the viewer, her left arm reaching down in front of her behind the handlebar grip, her hand cut off by the edge. She smiles softly, lips parted. She wears a short white floral dress with thin straps. Daylit forest dirt track, a parked red quad behind. Part of a white speech bubble in the top left corner."
+     },
+     {
+      "file": "roxy_05.jpg",
+      "text": "Close-up of ohwx_rxy from the chest up, seen from slightly below. Her head tilts back and her eyes look upward; her arms and hands are out of frame. She looks shocked and embarrassed, brows raised in worry, mouth wide open, cheeks blushing. She wears a white floral bra-style top with thin straps. Behind her is a bright, blurred pale green outdoor background. There are speed lines, a sweat drop, blush lines, and a black panel border with a white margin."
+     },
+     {
+      "file": "roxy_06.jpg",
+      "text": "Thigh-up view of ohwx_rxy at eye level. She stands with her right side turned toward the camera, looking at the viewer. Her right arm bends across her chest, the index finger touching her lower lip; her left arm is mostly hidden. Her lips are parted, with a shy, hesitant, blushing expression. She wears a white floral dress with thin straps and a torn neckline. She is in a forest with bushes and tree trunks, in soft warm light. Her legs are cut off by the frame."
+     },
+     {
+      "file": "roxy_07.jpg",
+      "text": "Full-body view of ohwx_rxy at eye level in a tall, narrow frame. She stands facing the viewer, arms crossed over her midriff, legs slightly apart, looking at the viewer. She looks worried and embarrassed, blushing, with a small frown. She wears a torn white floral top with thin straps, a short white floral skirt with a side slit and white bow, and white sneakers. Leafy bushes hide one foot in a shaded forest. There are sweat drops and small white scraps among the leaves."
+     },
+     {
+      "file": "roxy_07_top.jpg",
+      "text": "Chest-up view of ohwx_rxy at eye level. She faces the viewer and looks straight ahead, shoulders bare and arms lowered, with her forearms and hands cut off by the bottom of the frame. She looks worried and embarrassed, brows drawn up, mouth closed in a small frown, cheeks blushing. She wears a torn white floral top with thin straps. Behind her are blurred green foliage and tree trunks in muted, soft daylight. There are sweat drops and blush lines."
+     },
+     {
+      "file": "roxy_08.jpg",
+      "text": "Upper-body front view at eye level of ohwx_rxy. She stands facing the viewer, left arm bent with curled hand near her shoulder, right arm running out of frame. Lips parted, mildly surprised. White floral dress with thin straps and torn neckline, small earrings. Sunlit green forest. A speech bubble tail at top, another person's raised arm and dark clothing at the right edge."
+     },
+     {
+      "file": "roxy_08_top.jpg",
+      "text": "Close-up of ohwx_rxy from the chest up, front view at eye level. She faces and looks at the viewer, her left hand curled in front of her shoulder, right arm out of view. Lips parted, soft surprised expression. White patterned dress straps, small earrings. Green forest with tree trunks in soft daylight. A speech bubble tail at top, another person's cropped arm at the right edge."
+     },
+     {
+      "file": "roxy_09.jpg",
+      "text": "Waist-up front view at eye level of ohwx_rxy sitting on a wooden chair, head tilted to her right, looking at the viewer. Both arms reach down with hands together in front, cut off by the bottom edge. Gentle closed smile with slightly parted lips, blushing. White ribbed tank top, pink bottoms, small earrings. Warm-lit kitchen with spice jars, toaster and hanging pans. A wisp of steam below, a second chair's edge at right."
+     },
+     {
+      "file": "roxy_10.jpg",
+      "text": "Close-up side view from her right of ohwx_rxy, from head to upper torso. Her body is turned sideways and she looks back over her right shoulder at the viewer. Her right arm hangs down, cut off by the frame; hands are out of view. Soft, slight smile with parted lips. White ribbed tank top. Blurred warm indoor kitchen background. The top of her head is cropped, and a small pale smudge sits at the upper left."
+     },
+     {
+      "file": "roxy_11.jpg",
+      "text": "Waist-up view at eye level of ohwx_rxy, body turned sideways with her right shoulder forward and face turned to the viewer. Her right arm hangs down, cut off by the bottom edge. She smiles softly with parted lips. She wears a white ribbed tank top and a small stud earring. Behind her are a kitchen with wooden shelves, glass jars and a potted plant, in warm sunlight. A speech bubble tail enters from the top edge."
+     },
+     {
+      "file": "roxy_12.jpg",
+      "text": "Full-body view at a slightly low angle of ohwx_rxy sitting on a wooden swing, knees close together, lower legs dangling. Her right hand grips the metal chain; her left arm is partly cut off by the frame. She looks down to her right with a sad, blushing expression. She wears a blue sleeveless buttoned top, a short blue pleated skirt, white strappy sandals and a small earring. Green hills, grass, bushes and a cloudy sky, in soft warm daylight."
+     },
+     {
+      "file": "roxy_12_top.jpg",
+      "text": "Waist-up view at eye level of ohwx_rxy, facing the viewer with her head tilted slightly down. Her right hand grips a vertical metal swing chain; her left arm is cut off by the frame edge. She looks down to her right with lowered eyelids, raised inner brows, closed lips and a blush, seeming sad. She wears a blue sleeveless V-neck buttoned top and a small earring. Behind her is a blue and pale yellow sky with clouds, in soft light."
+     },
+     {
+      "file": "roxy_13.jpg",
+      "text": "Close-up from behind at eye level of ohwx_rxy, head and upper back in view, her head turned in profile over her left shoulder. Her arms hang down, hands out of frame. She looks to the side with parted lips, a blush and a worried, surprised expression. She wears a blue sleeveless top. Behind her are green hills, bushes and grass in daylight. A speech bubble tail enters from the top, and a small cropped pale shape sits at the lower left edge."
+     },
+     {
+      "file": "roxy_14.jpg",
+      "text": "Nearly full-body view of ohwx_rxy from behind. She sits on a wooden swing, looking over her right shoulder at the viewer, right hand gripping the chain, left arm hidden, legs extending to the right. She smiles with parted lips. She wears a sleeveless blue-grey dress with a pleated skirt, a small stud earring and white strapped sandals. Tree branches, green hills and soft warm daylight. The frame cuts off part of her feet."
+     },
+     {
+      "file": "roxy_15.jpg",
+      "text": "Knees-up front view of ohwx_rxy at eye level. She sits on an orange-brown ledge, arms crossed over her midriff, knees angled toward her left, gazing off to her left. Her brows are raised in a worried, uncertain look, lips closed. She wears a sleeveless blue denim dress with a deep V-neck, front buttons and a short pleated skirt. Sunny grassy field with plants, stones and blue sky. The frame cuts off her lower legs and right side."
+     },
+     {
+      "file": "roxy_15_top.jpg",
+      "text": "Hips-up front view of ohwx_rxy at eye level. Her arms are crossed over her midriff, and she gazes off to her left. Her brows are raised in a worried, uncertain look, lips closed. She wears a sleeveless blue denim dress with a deep V-neck, front buttons and a pleated skirt. Sunny grassy field with plants, pale stones, a tan hill and clear blue sky. The frame cuts off her right arm, right hand and lower body."
+     },
+     {
+      "file": "roxy_16.jpg",
+      "text": "Extreme close-up of ohwx_rxy's face from the front. Both hands are raised with curled fingers, covering her mouth, while she looks toward the viewer. Her brows are tilted up in a shy, embarrassed expression with a deep red blush. No clothing is in view. Behind her are pine trees and a blue cloudy sky in bright daylight. Diagonal blush lines mark her cheeks. The frame cuts off the top of her head and her hands."
+     },
+     {
+      "file": "roxy_17.jpg",
+      "text": "Waist-up three-quarter view at eye level of ohwx_rxy. She sits at a table, her left forearm reaching across it with the hand resting flat, her right arm lowered, and looks off toward her right. Her mouth is open in pleasant surprise. She wears a white T-shirt with black stripes. Softly lit beige tiled kitchen. Her right hand is out of frame; a dark brown shape and an orange object are cut off at the edges."
+     },
+     {
+      "file": "roxy_17_top.jpg",
+      "text": "Close-up head-and-chest view at eye level of ohwx_rxy in three-quarter angle. Her upper body is upright, her head turned toward her right, gazing off to that side. Her mouth is open in pleasant surprise. She wears a white crew-neck T-shirt with black stripes. Pale tiled kitchen with hanging utensils, in soft, even light. Her arms and lower body are cut off by the frame."
+     },
+     {
+      "file": "roxy_18.jpg",
+      "text": "Waist-up front view at eye level of ohwx_rxy. She sits at a table, head tilted toward her left, elbows bent, palms pressed together in front of her chest. She winks and laughs with an open mouth. She wears a white T-shirt with black stripes and a small stud earring. Wooden kitchen cabinets and white tiles, warm sunlight. Cut-off dark lettering sits at the top edge, and a white plate edge shows in the bottom corner."
+     },
+     {
+      "file": "roxy_19.jpg",
+      "text": "Full-body front view of ohwx_rxy. She skips forward, right leg leading, left leg bent behind, right arm raised holding a kite, left arm stretched low to the side with fingers spread. She looks at the viewer with a joyful open smile. She wears a short red dress with a corset bodice and bow-trimmed straps, white socks and white sneakers. Sunny flowery meadow with trees and clouds. The yellow, blue and red kite is cut off; a small black stroke marks the top edge."
+     },
+     {
+      "file": "roxy_19_top.jpg",
+      "text": "Knees-up front view of ohwx_rxy at eye level. She stands, raising her right arm to hold a kite by its corner, her left arm stretched down and outward with fingers spread. She looks at the viewer with a joyful open-mouthed smile. She wears a red strappy dress with small bows and a flared skirt. Sunny meadow, trees, cloudy sky. The frame cuts off the kite and her legs; a small black line sits at the top edge."
+     },
+     {
+      "file": "roxy_20.jpg",
+      "text": "Three-quarter view of ohwx_rxy from a high angle. She kneels on grass, holding a flat kite beside her lap, right hand on its far side and left arm reaching across to its near edge. She gazes up and off to her right, mouth open, brows raised in a troubled look, blushing. She wears a red sleeveless dress with a flared skirt. Bright daylit meadow with small flowers. A speech bubble edge and a cropped tan shape sit at left; the frame cuts off her head top."
+     },
+     {
+      "file": "roxy_21.jpg",
+      "text": "Full front view of ohwx_rxy from a high angle. She kneels on the grass with her knees toward the viewer, both hands holding a kite upright against her front, over her lap. She looks up at the viewer with wide eyes, open mouth and a light blush, seeming surprised. She wears a red sleeveless dress with a short flared skirt. Sunlit green meadow with small flowers. The kite string trails to the bottom edge; her feet are hidden."
+     },
+     {
+      "file": "roxy_21_top.jpg",
+      "text": "Waist-up front view of ohwx_rxy from a slightly high angle. Both of her hands hold the top of an upright kite in front of her body, elbows bent at her sides. She looks up at the viewer with wide eyes, an open mouth and a light blush, seeming surprised. She wears a red sleeveless dress with shoulder straps. Sunlit green meadow with small flowers. The bottom of the frame cuts off the kite and her lower body."
+     },
+     {
+      "file": "roxy_22.jpg",
+      "text": "Hips-up side view at eye level. ohwx_rxy stands with her left side toward the viewer, looking back over her left shoulder at the camera, right arm reaching behind her back, hands out of view. She gives a sly, half-lidded smile with parted lips, blushing. She wears a red fitted dress with thin straps. Pale blue sky, soft bright light. The frame cuts off her lower body and left forearm."
+     },
+     {
+      "file": "roxy_23.jpg",
+      "text": "Full-body three-quarter view from a low angle. ohwx_rxy strides in midair, left leg forward, right leg trailing, right arm bent across her chest in a fist, left hand holding a red reel with a taut string. She looks ahead, startled, mouth wide open. She wears a red corset-style mini dress with small bows, white socks and white sneakers. Grassy flowered hillside, cloudy sky, bright daylight. A partial object is cut off at the bottom edge."
+     },
+     {
+      "file": "roxy_24.jpg",
+      "text": "Close-up from the chest up, front view at eye level. ohwx_rxy faces the viewer, head slightly tilted, eyes looking down; her arms and hands are mostly out of frame. She looks shocked and indignant, brows furrowed, mouth wide open, blushing. She wears a red top with thin straps and small bows. Dark purple backdrop with radiating speed lines and jagged lightning shapes. A blue sweat drop sits by her head. The frame cuts off the top of her head."
+     },
+     {
+      "file": "roxy_25.jpg",
+      "text": "Thigh-up front view at eye level. ohwx_rxy stands facing the viewer, right hand holding up a white smartphone showing an \"Offer of Admission\" email, left arm behind her back. She beams with a wide open smile, eyes closed, blushing. She wears a white floral sundress with thin straps. Behind her are a house wall with white siding, a brown door and a window, in soft warm light with small sparkles. The frame cuts off the top of her head and her lower legs."
+     },
+     {
+      "file": "roxy_26.jpg",
+      "text": "Knees-up three-quarter front view at eye level. ohwx_rxy strides with legs apart, looking off toward her right. Her bent left arm is raised, holding a thin black string; her right arm reaches down and back, its hand cut off by the frame. She smiles with an open mouth. She wears a sleeveless red scoop-neck mini dress with a pleated skirt. Sunny grassy slope with flowers under a blue cloudy sky. Lower legs are cropped."
+     },
+     {
+      "file": "roxy_27.jpg",
+      "text": "Full-body rear view from a low angle. ohwx_rxy moves away, her left foot kicked up behind and her right foot on the grass. Her left arm hangs down, the hand at her skirt hem; her right arm reaches outward, cut off by the frame. Her head is turned toward her right, face hidden. She wears a red mini dress with thin straps, a laced corset bodice and flared skirt, white socks and white sneakers. Sunny flowery meadow, blue cloudy sky."
+     },
+     {
+      "file": "roxy_27_top.jpg",
+      "text": "Thighs-up rear view from a low angle. ohwx_rxy walks away with her back to the viewer, head turned toward her right, face hidden. Her left arm hangs down, the hand at the edge of her fluttering skirt. Her right arm reaches outward, cut off by the frame. She wears a red mini dress with thin straps, a laced corset bodice and flared pleated skirt. Bright daylight, blue sky with white clouds. Her legs are cropped at the thighs."
+     },
+     {
+      "file": "roxy_28.jpg",
+      "text": "Full-body front view from a high angle. ohwx_rxy walks forward, right leg leading, looking off toward her right. Her right arm reaches down to hold the hand of a second person, cropped out at the frame edge. Her left arm is held out low, fingers spread. She smiles with parted lips and blushes. She wears a sleeveless red square-neck mini dress, a small white earring, white socks and white sneakers. Daylit green meadow with yellow and pale flowers, small white specks."
+     },
+     {
+      "file": "roxy_28_top.jpg",
+      "text": "Thigh-up front view at eye level. ohwx_rxy walks with her head turned to her right, looking off to that side. Her right arm reaches down, holding a cropped second person's hand; her left arm extends out, fingers spread. She smiles happily with an open mouth. She wears a red sleeveless square-neck dress with a flared skirt and a small white earring. Blurred green and beige grass, soft daylight. Her legs are cut off by the frame."
+     },
+     {
+      "file": "roxy_29.jpg",
+      "text": "Full-body view from behind, slightly low angle. ohwx_rxy walks away, head turned in profile to her left, her left arm reaching down and out, right arm hanging by her side, right heel lifted. Her eyes are closed, her expression calm. She wears a short red dress with thin straps, white socks and white sneakers. A flowery grass meadow under a cloudy blue sky, warm sunlight. Her left hand is cut off by the frame, with a sliver of something tan there."
+     },
+     {
+      "file": "roxy_29_top.jpg",
+      "text": "Thigh-up view from behind, slightly low angle. ohwx_rxy walks away, head turned in profile to her left, her left arm reaching down and out, right arm hanging by her side. Her eyes are closed, her expression calm. She wears a red dress with thin straps, a seamed fitted bodice and a flared skirt. A cloudy pale blue sky, warm golden light. Her legs and left hand are cut off by the frame, with a tan shape at that hand."
+     },
+     {
+      "file": "roxy_30.jpg",
+      "text": "Three-quarter-length close view from a slightly high angle. ohwx_rxy crouches with knees bent, body angled to her right, face turned to the viewer, looking into the camera. Both arms reach down, her left hand tucked between her thighs, her right hand hidden. Her lips are slightly parted in a soft expression. She wears a blue sleeveless button-front top, a blue pleated mini skirt and white strap shoes. Grass beside a pond, warm daylight. Her knee and foot are cut off by the frame."
+     }
+    ],
+    "usd": 0
+   }
+  ],
+  "teach": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797450102.4824028,
+    "usd": 3.44,
+    "seconds": 408,
+    "text": "Файл LoRA: 161 МБ.",
+    "params": {
+     "кроки": 800,
+     "learning rate": 0.0001,
+     "роздільність": 1024,
+     "слово-тригер": "ohwx_rxy",
+     "картинок": 40
+    }
+   }
+  ],
+  "lora": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797450102.4824028,
+    "lora": "klein_800",
+    "title": "800 кроків",
+    "seconds": 0
+   }
+  ]
+ }
+}

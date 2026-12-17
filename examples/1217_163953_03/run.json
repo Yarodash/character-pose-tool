@@ -1,0 +1,109 @@
+{
+ "queued": false,
+ "list": [],
+ "id": "1217_163953_03",
+ "pose": "Тягнеться вгору, щоб дістати щось із верхньої полиці, вигляд збоку.",
+ "auto": false,
+ "created": 1797521993.4164042,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522207.3388078,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "blue sleeveless button-front denim-style dress with a plunging neckline and pleated short skirt, white strappy sandals",
+     "outfit_uk": "Синя джинсова сукня без рукавів, білі босоніжки",
+     "place_uk": "Затишна кухня з дерев'яними полицями",
+     "staging_uk": "Вид збоку з трохи повернутим до камери обличчям: вона тягнеться на носочку однією ногою, друга м'яко зігнута позаду, спина злегка вигнута, і від кінчиків пальців до п'яти йде одна довга лінія. Вільна рука легко лежить на стільниці, а хвиля волосся спадає по спині.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Side view: the camera is at chest height and looks at her from the side, her body in profile turned about 70 degrees away from the camera and her face in three-quarter view. Full-body framing with space above her head and raised hand; the shelf, the jar in her fingers and her feet are all inside the picture. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks, nose and shoulders, a curvy figure with a narrow waist and small stud earrings. She stretches up on tiptoe, standing on her left foot, her right leg bent softly behind her with the toes pointed. Her right arm is stretched long above her head, wrist loose, long fingers closing softly around a glass jar on a high wooden shelf. Her left hand rests lightly on the kitchen counter beside her, fingers lying side by side. Her back is gently arched, with air between her arm and waist. Both eyes look up at the jar, eyebrows slightly raised, eyelids wide open, lips slightly parted in a small concentrated smile. She wears a blue sleeveless button-front denim-style dress with a plunging neckline and a pleated short skirt that covers her thighs down to mid-thigh, and white strappy sandals. Behind her is a cosy, softly blurred kitchen with wooden shelves and warm window light, in rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose, small stud earrings. Both eyes look up at the jar, eyebrows slightly raised, lips slightly parted in a small concentrated smile. Her right hand, stretched up, closes softly around the jar while her left hand rests on the counter. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.030268,
+    "seconds": 20.0
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522227.356692,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Side view: the camera is at chest height and looks at her from the side, her body in profile turned about 70 degrees away from the camera and her face in three-quarter view. Full-body framing with space above her head and raised hand; the shelf, the jar in her fingers and her feet are all inside the picture. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks, nose and shoulders, a curvy figure with a narrow waist and small stud earrings. She stretches up on tiptoe, standing on her left foot, her right leg bent softly behind her with the toes pointed. Her right arm is stretched long above her head, wrist loose, long fingers closing softly around a glass jar on a high wooden shelf. Her left hand rests lightly on the kitchen counter beside her, fingers lying side by side. Her back is gently arched, with air between her arm and waist. Both eyes look up at the jar, eyebrows slightly raised, eyelids wide open, lips slightly parted in a small concentrated smile. She wears a blue sleeveless button-front denim-style dress with a plunging neckline and a pleated short skirt that covers her thighs down to mid-thigh, and white strappy sandals. Behind her is a cosy, softly blurred kitchen with wooden shelves and warm window light, in rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.065348678,
+    "seconds": 24.7
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522252.06235,
+    "good": true,
+    "score": 8,
+    "text": "Дівчина збоку тягнеться рукою до банки на верхній полиці, анатомія й обличчя в нормі, сцена цілісна.",
+    "extra": "",
+    "usd": 0.004986,
+    "seconds": 3.2
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522255.228313,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 561770725,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose, small stud earrings. Both eyes look up at the jar, eyebrows slightly raised, lips slightly parted in a small concentrated smile. Her right hand, stretched up, closes softly around the jar while her left hand rests on the counter. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 69.2
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522324.4654827,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 98 % від артів.",
+    "seconds": 0.5
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522324.9317522,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.1
+   }
+  ]
+ },
+ "character": "roxy",
+ "lora": "klein_800",
+ "kind": "pose"
+}

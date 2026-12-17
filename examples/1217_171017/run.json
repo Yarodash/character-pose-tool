@@ -1,0 +1,120 @@
+{
+ "kind": "pose",
+ "character": "roxy",
+ "lora": "klein_800",
+ "queued": false,
+ "list": [
+  "1217_171017"
+ ],
+ "id": "1217_171017",
+ "pose": "Йде парком під парасолькою, вигляд спереду, на повен зріст.",
+ "auto": true,
+ "created": 1797523817.4601707,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523817.4661589,
+    "plan": {
+     "implied_uk": "Вона йде парком під дощем: з сірого неба падають краплі, алея мокра з калюжами та відблисками, листя блищить, з парасольки стікають краплі, а сама вона залишається сухою.",
+     "shape": "portrait",
+     "outfit": "red sleeveless short flared dress with corset-style bodice, lace-up back and bow straps, white socks, white sneakers",
+     "outfit_uk": "червона коротка сукня з корсетом, білі кросівки",
+     "place_uk": "мокра алея міського парку",
+     "staging_uk": "Вигляд спереду на повен зріст, але тулуб трохи повернутий, а голова з усмішкою дивиться вперед; вона робить крок, вага на одній нозі, парасолька в одній руці, друга рука вільно й м'яко відведена від талії, спідниця злегка гойдається.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Front view at eye level: the camera is in front of her and shows her whole body from head to shoes, with space above her head and the whole umbrella inside the picture. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks and nose, small stud earrings, a curvy figure and a narrow waist, walks towards the camera along a park path. Her body is turned slightly to one side, her face looks forward. Her right hand holds the umbrella handle up at shoulder height, the left hand swings loosely at her side with long soft fingers and a loose wrist. She steps forward with her left foot, the weight on the right leg, the hips and shoulders tilted in opposite directions, her back gently straight. Both blue eyes look ahead at the viewer's side of the path, her eyelids are relaxed, her eyebrows slightly raised and her mouth in a soft cheerful smile. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps, white socks and white sneakers; the skirt sways in soft curves and covers her thighs. It rains: drops fall from a grey sky and run off the edge of the large umbrella, the gravel path is wet with puddles and reflections. Behind her are softly blurred trees with glossy wet leaves and benches in rich middle tones, in soft diffused light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, small stud earrings, a soft cheerful smile, both eyes looking ahead. One hand holds the umbrella handle at shoulder height, the other swings loosely at her side with soft fingers. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.015066,
+    "seconds": 10.9
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523828.3938608,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Front view at eye level: the camera is in front of her and shows her whole body from head to shoes, with space above her head and the whole umbrella inside the picture. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks and nose, small stud earrings, a curvy figure and a narrow waist, walks towards the camera along a park path. Her body is turned slightly to one side, her face looks forward. Her right hand holds the umbrella handle up at shoulder height, the left hand swings loosely at her side with long soft fingers and a loose wrist. She steps forward with her left foot, the weight on the right leg, the hips and shoulders tilted in opposite directions, her back gently straight. Both blue eyes look ahead at the viewer's side of the path, her eyelids are relaxed, her eyebrows slightly raised and her mouth in a soft cheerful smile. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps, white socks and white sneakers; the skirt sways in soft curves and covers her thighs. It rains: drops fall from a grey sky and run off the edge of the large umbrella, the gravel path is wet with puddles and reflections. Behind her are softly blurred trees with glossy wet leaves and benches in rich middle tones, in soft diffused light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.056777993,
+    "seconds": 17.4
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523845.76021,
+    "good": true,
+    "score": 9,
+    "text": "Дівчина йде парком під парасолькою, видно її спереду на повен зріст, у неї дві руки й дві ноги, без помилок.",
+    "extra": "",
+    "arms": 2,
+    "elbows": [
+     "bare, left of the picture, bent, belongs to the hand holding the umbrella handle",
+     "bare, right of the picture, slightly bent, belongs to the relaxed hanging hand"
+    ],
+    "legs": 2,
+    "anomalies": [],
+    "usd": 0.00989,
+    "seconds": 4.9
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523850.7066386,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 897156149,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, small stud earrings, a soft cheerful smile, both eyes looking ahead. One hand holds the umbrella handle at shoulder height, the other swings loosely at her side with soft fingers. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 66.1
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523916.8552215,
+    "image": "final.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": true,
+    "text": "Бліда, виправлено. Насиченість шкіри 91 % від артів. Світло: темніше в середньому на 0 %. Колір шкіри: ×1,16",
+    "seconds": 4.2
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523921.0344908,
+    "accepted": true,
+    "image": "final.png",
+    "file": "out/1217_171017_ok.png",
+    "seconds": 0.2
+   }
+  ]
+ }
+}

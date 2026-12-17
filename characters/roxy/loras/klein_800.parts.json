@@ -1,0 +1,10 @@
+{
+ "size": 160696192,
+ "sha256": "ee9973732e702ab1b6b085cdaca04d29eb7023cf9588fd7a5c62f96a8b263fb0",
+ "parts": [
+  "klein_800.part1",
+  "klein_800.part2",
+  "klein_800.part3",
+  "klein_800.part4"
+ ]
+}

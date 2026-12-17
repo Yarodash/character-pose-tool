@@ -1,0 +1,120 @@
+{
+ "kind": "pose",
+ "character": "roxy",
+ "lora": "klein_800",
+ "queued": false,
+ "list": [
+  "1217_165237_01",
+  "1217_165237_03"
+ ],
+ "id": "1217_165237_03",
+ "pose": "Сидить за столиком у кафе й читає книжку, підперши щоку рукою.",
+ "auto": true,
+ "created": 1797522757.288852,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523632.986937,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "white floral-print sundress with thin spaghetti straps, short skirt with a white bow tie at the side, white sneakers",
+     "outfit_uk": "біла квітчаста сукня на бретельках, кросівки",
+     "place_uk": "тераса затишного кафе",
+     "staging_uk": "Камера дивиться з трьох чвертей спереду-справа, трохи зверху: корпус дівчини повернутий убік від камери, голова ніжно схилена до книжки, а лінія від потилиці через пряму спину створює плавну дугу. Права рука підпирає щоку, ліва легко лежить на сторінці, між ліктями і талією є повітря.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Three-quarter view: the camera is in front of her and to her right, slightly above, and her body is turned about 40 degrees away from it. The framing runs from above her head down to her hips and the tabletop; her whole head has space above it, and both hands and the open book are fully inside the picture. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. She sits upright at a small round café table, her spine gently arched, her weight on one hip. Her right elbow rests on the table and her right hand supports her right cheek, the wrist loose and the fingers long and soft. Her left hand lies on the open book, its fingertips touching the page corner. The book lies on the table with its pages facing her. Her head is tilted toward the right hand. Both eyes look down at the page, the eyelids half lowered, the eyebrows relaxed, and the mouth has a small dreamy smile. She wears a white floral-print sundress with thin spaghetti straps and a short skirt with a white bow tie at the side, and white sneakers. Behind her is a sunny café terrace with a cup of tea on the table, green plants and wooden chairs, softly blurred, in warm golden light and rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks and nose, small stud earrings. Her eyes look down at the book, eyelids half lowered, with a soft dreamy smile. Her right hand supports her cheek with relaxed fingers, her left hand rests on the page. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.025618,
+    "seconds": 16.6
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523649.6256337,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Three-quarter view: the camera is in front of her and to her right, slightly above, and her body is turned about 40 degrees away from it. The framing runs from above her head down to her hips and the tabletop; her whole head has space above it, and both hands and the open book are fully inside the picture. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. She sits upright at a small round café table, her spine gently arched, her weight on one hip. Her right elbow rests on the table and her right hand supports her right cheek, the wrist loose and the fingers long and soft. Her left hand lies on the open book, its fingertips touching the page corner. The book lies on the table with its pages facing her. Her head is tilted toward the right hand. Both eyes look down at the page, the eyelids half lowered, the eyebrows relaxed, and the mouth has a small dreamy smile. She wears a white floral-print sundress with thin spaghetti straps and a short skirt with a white bow tie at the side, and white sneakers. Behind her is a sunny café terrace with a cup of tea on the table, green plants and wooden chairs, softly blurred, in warm golden light and rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.051115385,
+    "seconds": 15.0
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523664.660109,
+    "good": true,
+    "score": 9,
+    "text": "Дівчина сидить за столиком у кафе, читає книжку й підпирає щоку рукою, у неї дві руки без помилок.",
+    "extra": "",
+    "arms": 2,
+    "elbows": [
+     "bare elbow at lower left, resting on the table, belonging to the hand propping her cheek",
+     "bare elbow at right, beside her waist, belonging to the hand resting on the book"
+    ],
+    "legs": 0,
+    "anomalies": [],
+    "usd": 0.009674,
+    "seconds": 6.1
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523670.7629085,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 1738242331,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks and nose, small stud earrings. Her eyes look down at the book, eyelids half lowered, with a soft dreamy smile. Her right hand supports her cheek with relaxed fingers, her left hand rests on the page. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 64.2
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523734.9300685,
+    "image": "final.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": true,
+    "text": "Бліда, виправлено. Насиченість шкіри 92 % від артів. Світло: темніше в середньому на 0,8 %. Колір шкіри: ×1,15",
+    "seconds": 3.8
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523738.6975517,
+    "accepted": true,
+    "image": "final.png",
+    "file": "out/1217_165237_03_ok.png",
+    "seconds": 0.0
+   }
+  ]
+ }
+}

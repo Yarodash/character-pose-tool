@@ -1,0 +1,113 @@
+{
+ "kind": "pose",
+ "character": "roxy",
+ "lora": "klein_800",
+ "queued": false,
+ "list": [
+  "1217_165237_01",
+  "1217_165237_03"
+ ],
+ "id": "1217_165237_01",
+ "pose": "Стоїть біля вікна з чашкою кави в руках, вигляд у три чверті.",
+ "auto": true,
+ "created": 1797522757.2747014,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522757.2950091,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "white floral-print sundress with thin spaghetti straps, plunging neckline and short skirt with a white bow tie at the side; white sneakers",
+     "outfit_uk": "Біла квітчаста сукня, білі кросівки",
+     "place_uk": "Біля вікна на затишній кухні",
+     "staging_uk": "Вигляд у три чверті: тіло повернуте від камери, а обличчя озирається до неї з легкою усмішкою. Вона стоїть, спираючись на одну ногу, шия довга, лікті відведені від талії, а пальці м'яко тримають чашку.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Three-quarter view: the camera is in front of her at eye level, her body turned about 40 degrees away from it and her face turned back toward it. Her whole figure from head to sneakers is in the picture with space above her head, the hands and cup large. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, small stud earrings. Her weight is on one leg, the other knee softly bent with the toe pointed, hips and shoulders tilted in opposite ways, neck long. Both hands hold a white ceramic coffee cup at chest height: one hand cradles the bottom, the other wraps the side, long fingers lying softly together, elbows free of her waist. Both eyes look at the camera, eyelids relaxed, eyebrows slightly raised, lips in a small warm smile. She wears a white floral-print sundress with thin spaghetti straps, plunging neckline and short skirt with a white bow tie at the side, and white sneakers; the skirt falls in soft curves over her thighs. She stands beside a tall window in a cozy kitchen, softly blurred, warm morning light, rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, a small warm smile, eyebrows slightly raised, both eyes looking at the camera. Her hands hold the white coffee cup at chest height, one beneath it and one around its side. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.027732,
+    "seconds": 15.5
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522772.7576804,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. Three-quarter view: the camera is in front of her at eye level, her body turned about 40 degrees away from it and her face turned back toward it. Her whole figure from head to sneakers is in the picture with space above her head, the hands and cup large. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, small stud earrings. Her weight is on one leg, the other knee softly bent with the toe pointed, hips and shoulders tilted in opposite ways, neck long. Both hands hold a white ceramic coffee cup at chest height: one hand cradles the bottom, the other wraps the side, long fingers lying softly together, elbows free of her waist. Both eyes look at the camera, eyelids relaxed, eyebrows slightly raised, lips in a small warm smile. She wears a white floral-print sundress with thin spaghetti straps, plunging neckline and short skirt with a white bow tie at the side, and white sneakers; the skirt falls in soft curves over her thighs. She stands beside a tall window in a cozy kitchen, softly blurred, warm morning light, rich middle tones. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.050162525,
+    "seconds": 17.0
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522789.7173474,
+    "good": true,
+    "score": 8,
+    "text": "Персонажка стоїть біля вікна з чашкою кави в руках, вигляд у три чверті, анатомія й обличчя в нормі, без явних дефектів.",
+    "extra": "",
+    "usd": 0.005068,
+    "seconds": 3.2
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522792.8931932,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 789605229,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, a small warm smile, eyebrows slightly raised, both eyes looking at the camera. Her hands hold the white coffee cup at chest height, one beneath it and one around its side. The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described. The character is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, the figure has the same size and stands in the same place, and every part of the body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 68.1
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522861.041811,
+    "image": "final.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": true,
+    "text": "Бліда, виправлено. Насиченість шкіри 89 % від артів. Світло: темніше в середньому на 0,9 %. Колір шкіри: ×1,19",
+    "seconds": 15.3
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523520.2807012,
+    "accepted": true,
+    "image": "final.png",
+    "file": "out/1217_165237_01_ok.png",
+    "seconds": 0.0
+   }
+  ]
+ }
+}

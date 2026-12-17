@@ -1,0 +1,109 @@
+{
+ "queued": false,
+ "list": [],
+ "id": "1217_163953_01",
+ "pose": "Сидить на підлозі, обійнявши коліна, голова трохи нахилена.",
+ "auto": false,
+ "created": 1797521993.3889897,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521993.434734,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "red sleeveless short flared dress with corset-style bodice, lace-up back and bow straps; white socks and white sneakers",
+     "outfit_uk": "червона коротка сукня з корсетом, білі кеди",
+     "place_uk": "затишна вітальня, дерев'яна підлога",
+     "staging_uk": "Три чверті: вона сидить боком до камери, обійнявши коліна, обличчя повернуте назад до глядача, голова ніжно нахилена до плеча. Одна рука обхоплює гомілки, інша лежить м'яко зверху, спина злегка вигнута, а спідниця прикриває стегна.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Three-quarter view: the camera is at the level of her face, slightly in front of her, and her body is turned about 40 degrees away from it while her face is turned back toward it. The full figure is in the frame, her whole head with space above it, both hands and both feet. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, a fair complexion with prominent freckles on her cheeks, nose and shoulders, a curvy figure with a narrow waist, and small stud earrings. She sits on the floor with both knees drawn up together and turned to one side, her thighs pressed close and the skirt falling over them. Her arms wrap around her shins, one hand holding the opposite wrist loosely, with long fingers lying softly side by side. Her back is gently arched and her head tilts slightly toward her shoulder. Her eyes look warmly toward the viewer, the eyelids relaxed, her eyebrows slightly raised and her lips in a soft, shy smile with a faint blush. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps, white socks and white sneakers. She sits on a warm wooden floor in a cosy living room with a soft sofa and plants blurred behind her, rich middle tones and warm golden light from a window. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: a young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes and prominent freckles on her cheeks and nose. Her head tilts slightly, both eyes look warmly at the viewer, with a soft shy smile and a faint blush. Her arms hug her knees, one hand loosely holding the other wrist with soft fingers.} She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.013416,
+    "seconds": 7.9
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522001.3621135,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Three-quarter view: the camera is at the level of her face, slightly in front of her, and her body is turned about 40 degrees away from it while her face is turned back toward it. The full figure is in the frame, her whole head with space above it, both hands and both feet. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, a fair complexion with prominent freckles on her cheeks, nose and shoulders, a curvy figure with a narrow waist, and small stud earrings. She sits on the floor with both knees drawn up together and turned to one side, her thighs pressed close and the skirt falling over them. Her arms wrap around her shins, one hand holding the opposite wrist loosely, with long fingers lying softly side by side. Her back is gently arched and her head tilts slightly toward her shoulder. Her eyes look warmly toward the viewer, the eyelids relaxed, her eyebrows slightly raised and her lips in a soft, shy smile with a faint blush. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps, white socks and white sneakers. She sits on a warm wooden floor in a cosy living room with a soft sofa and plants blurred behind her, rich middle tones and warm golden light from a window. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.049772564,
+    "seconds": 12.9
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797522014.2580416,
+    "good": true,
+    "score": 8,
+    "text": "Дівчина сидить на підлозі, обіймає коліна, голова злегка нахилена; анатомія в нормі, червоне під спідницею виглядає як тканина сукні.",
+    "extra": "",
+    "usd": 0.008094,
+    "seconds": 6.8
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522021.106588,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 865787190,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: a young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes and prominent freckles on her cheeks and nose. Her head tilts slightly, both eyes look warmly at the viewer, with a soft shy smile and a faint blush. Her arms hug her knees, one hand loosely holding the other wrist with soft fingers.} She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 70.2
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522091.3555021,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 102 % від артів.",
+    "seconds": 0.7
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797522092.0785983,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.0
+   }
+  ]
+ },
+ "character": "roxy",
+ "lora": "klein_800",
+ "kind": "pose"
+}

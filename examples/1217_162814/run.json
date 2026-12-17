@@ -1,0 +1,109 @@
+{
+ "id": "1217_162814",
+ "pose": "Крупний план: обидві руки біля обличчя, пальці розведені, видно всі 10 пальців.",
+ "auto": false,
+ "created": 1797521294.3500912,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521294.355988,
+    "plan": {
+     "shape": "square",
+     "outfit": "red sleeveless short flared dress with corset-style bodice, lace-up back and bow straps",
+     "outfit_uk": "червона коротка сукня з корсетним ліфом",
+     "place_uk": "затишна кав'ярня з теплим світлом",
+     "staging_uk": "Крупний план у три чверті: плечі повернені від камери, обличчя обернене назад до глядача, голова трохи нахилена. Обидві долоні біля щік із розведеними довгими пальцями, зап'ястя розслаблені, а лікті відведені від тіла.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Close-up view: the camera is in front of her at eye level, slightly turned so that her shoulders face away at about 35 degrees and her face is turned back toward the camera. Her whole head is inside the picture with space above it, and both hands are fully in view and large. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, a fair complexion with prominent freckles on her cheeks, nose and shoulders, and small stud earrings. Her head is tilted gently to one side. Both hands are raised beside her face, palms open toward the camera, with all five fingers of each hand spread wide apart and clearly separated, wrists loose, so that all ten fingers are visible. Her elbows are held away from her body. Her eyes look straight into the camera, wide and bright, her eyebrows lifted a little, and her lips are parted in a surprised, cheerful smile with a light blush on her cheeks. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps. She sits in a cozy cafe, softly blurred, with rich warm middle tones, golden light from hanging lamps and wooden tables far behind her. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Square image, aspect ratio 1:1.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, small stud earrings. Her eyes look straight into the camera, brows lifted, lips parted in a surprised cheerful smile with a light blush. Both hands beside her face keep all ten fingers spread wide apart. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.01267,
+    "seconds": 7.2
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521301.5806398,
+    "image": "comp_1.png",
+    "size": [
+     1024,
+     1024
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Close-up view: the camera is in front of her at eye level, slightly turned so that her shoulders face away at about 35 degrees and her face is turned back toward the camera. Her whole head is inside the picture with space above it, and both hands are fully in view and large. A young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, a fair complexion with prominent freckles on her cheeks, nose and shoulders, and small stud earrings. Her head is tilted gently to one side. Both hands are raised beside her face, palms open toward the camera, with all five fingers of each hand spread wide apart and clearly separated, wrists loose, so that all ten fingers are visible. Her elbows are held away from her body. Her eyes look straight into the camera, wide and bright, her eyebrows lifted a little, and her lips are parted in a surprised, cheerful smile with a light blush on her cheeks. She wears a red sleeveless short flared dress with a corset-style bodice and bow straps. She sits in a cozy cafe, softly blurred, with rich warm middle tones, golden light from hanging lamps and wooden tables far behind her. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Square image, aspect ratio 1:1.",
+    "extra": "",
+    "usd": 0.049816694,
+    "seconds": 16.2
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521317.8334205,
+    "good": true,
+    "score": 9,
+    "text": "Обидві руки біля обличчя, пальці розведені, на кожній руці по 5 пальців, усього 10 видно; обличчя та анатомія нормальні.",
+    "extra": "",
+    "usd": 0.005096,
+    "seconds": 4.6
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521322.4829051,
+    "image": "klein.png",
+    "size": [
+     3840,
+     3840
+    ],
+    "seed": 874503474,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on cheeks and nose, small stud earrings. Her eyes look straight into the camera, brows lifted, lips parted in a surprised cheerful smile with a light blush. Both hands beside her face keep all ten fingers spread wide apart. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 121.4
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521443.932723,
+    "image": "klein.png",
+    "size": [
+     3840,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 101 % від артів.",
+    "seconds": 1.6
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521445.557254,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.2
+   }
+  ]
+ },
+ "character": "roxy",
+ "lora": "klein_800",
+ "kind": "pose",
+ "list": [],
+ "queued": false
+}

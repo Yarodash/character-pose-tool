@@ -1,0 +1,160 @@
+{
+ "kind": "pose",
+ "character": "roxy",
+ "lora": "klein_800",
+ "queued": false,
+ "list": [
+  "1217_170247"
+ ],
+ "id": "1217_170247",
+ "pose": "Знімає светр через голову, обличчя частково закрите.",
+ "auto": false,
+ "created": 1797523367.8625052,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523367.863749,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "cream ribbed sleeveless tank top, with a sage-green chunky knit sweater being pulled off over the head",
+     "outfit_uk": "кремовий топ, зелений светр знімає",
+     "place_uk": "затишна кухня з теплим світлом",
+     "staging_uk": "Три чверті: тулуб повернутий від камери, а обличчя озирається на глядача з-під светра, що сповзає вгору. Одна рука високо тягне светр, інша зігнута в лікті з вільним повітрям біля талії, спина злегка вигнута.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Three-quarter view: the camera is at chest height in front of her, her body is turned about 40 degrees away from it and her face is turned back toward it. Medium shot from the head to the waist, with space above her raised arms; the whole head and both hands are inside the picture. A young woman with long, wavy, vivid orange-red hair, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. She pulls a sage-green chunky knit sweater off over her head. Her left arm stretches up high, long fingers gripping the bunched sweater above her head; her right elbow is bent out to the side, with air between arm and waist, and her relaxed fingers hold the sweater near her ear. The neckline has slid up to her eyebrows and covers her forehead, while her eyes, nose and mouth are visible and orange waves spill out at the sides. Her head is tilted slightly back, both eyes look straight at the camera, eyebrows lifted, with a playful smile, slightly parted lips and a faint blush. Her spine is gently arched, shoulders and hips tilted in opposite directions. She wears a cream ribbed sleeveless tank top under the sweater. Behind her is a cozy kitchen with wooden cabinets and a window, softly blurred, in rich middle tones with warm golden light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks and nose, small stud earrings, lifted eyebrows, a playful smile with slightly parted lips and a faint blush, both eyes looking straight at the viewer. Her hands grip the sage-green sweater above and beside her head as she pulls it off. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0,
+    "reused": true,
+    "seconds": 0.0
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523367.867834,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Three-quarter view: the camera is at chest height in front of her, her body is turned about 40 degrees away from it and her face is turned back toward it. Medium shot from the head to the waist, with space above her raised arms; the whole head and both hands are inside the picture. A young woman with long, wavy, vivid orange-red hair, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. She pulls a sage-green chunky knit sweater off over her head. Her left arm stretches up high, long fingers gripping the bunched sweater above her head; her right elbow is bent out to the side, with air between arm and waist, and her relaxed fingers hold the sweater near her ear. The neckline has slid up to her eyebrows and covers her forehead, while her eyes, nose and mouth are visible and orange waves spill out at the sides. Her head is tilted slightly back, both eyes look straight at the camera, eyebrows lifted, with a playful smile, slightly parted lips and a faint blush. Her spine is gently arched, shoulders and hips tilted in opposite directions. She wears a cream ribbed sleeveless tank top under the sweater. Behind her is a cozy kitchen with wooden cabinets and a window, softly blurred, in rich middle tones with warm golden light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.066661514,
+    "seconds": 21.8,
+    "from_run": "1217_163953_05"
+   },
+   {
+    "at": {
+     "comp": 2
+    },
+    "state": "done",
+    "started": 1797523388.8895552,
+    "image": "comp_2.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Three-quarter view: the camera is at chest height in front of her, her body is turned about 40 degrees away from it and her face is turned back toward it. Medium shot from the head to the waist, with space above her raised arms; the whole head and both hands are inside the picture. A young woman with long, wavy, vivid orange-red hair, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. She pulls a sage-green chunky knit sweater off over her head. Her left arm stretches up high, long fingers gripping the bunched sweater above her head; her right elbow is bent out to the side, with air between arm and waist, and her relaxed fingers hold the sweater near her ear. The neckline has slid up to her eyebrows and covers her forehead, while her eyes, nose and mouth are visible and orange waves spill out at the sides. Her head is tilted slightly back, both eyes look straight at the camera, eyebrows lifted, with a playful smile, slightly parted lips and a faint blush. Her spine is gently arched, shoulders and hips tilted in opposite directions. She wears a cream ribbed sleeveless tank top under the sweater. Behind her is a cozy kitchen with wooden cabinets and a window, softly blurred, in rich middle tones with warm golden light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.061341272,
+    "seconds": 19.8,
+    "from_run": "1217_163953_05"
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797523368.3703904,
+    "good": false,
+    "score": 4,
+    "text": "Светр стягується через голову, але рукав з окремим ліктем і рукою зверху утворює третю руку.",
+    "extra": "A young woman with red hair pulls a green knit sweater up over her head with exactly two arms raised. One bare hand grips the sweater at the top of her head and the other bare hand grips it near her cheek. Both sleeves are empty and hang down loosely, and her face is partly covered by the sweater.",
+    "arms": 3,
+    "elbows": [
+     "bare elbow at the left edge, belongs to the hand pinching the sweater next to the head",
+     "bare elbow at the right, belongs to the arm that goes into the sweater on top of the head",
+     "sleeved elbow at the upper left, belongs to the hand at the top center"
+    ],
+    "legs": 0,
+    "anomalies": [
+     "a third arm: the green sleeve with its own elbow and hand at the top left does not join the bare right arm, which goes under the sweater, and it has no free shoulder"
+    ],
+    "usd": 0.027016,
+    "seconds": 20.4
+   },
+   {
+    "at": {
+     "comp": 2
+    },
+    "state": "done",
+    "started": 1797523389.3943222,
+    "good": true,
+    "score": 8,
+    "text": "Дівчина стягує зелений светр через голову, лоб частково закритий; дві руки, два лікті, без помітних дефектів.",
+    "extra": "",
+    "arms": 2,
+    "elbows": [
+     "Left, bare, bent at the lower left, belongs to the left hand holding the sweater edge",
+     "Right, bare, bent at the right edge, belongs to the top hand whose arm passes through the green sleeve"
+    ],
+    "legs": 0,
+    "anomalies": [],
+    "usd": 0.016276,
+    "seconds": 9.9
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523399.416167,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 818182195,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair, large bright blue eyes with long lashes, fair skin with prominent freckles on cheeks and nose, small stud earrings, lifted eyebrows, a playful smile with slightly parted lips and a faint blush, both eyes looking straight at the viewer. Her hands grip the sage-green sweater above and beside her head as she pulls it off. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 2,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 70.3
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523470.0216992,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 103 % від артів.",
+    "seconds": 0.8
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797523471.0276332,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.1
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "base_model": "waiIllustriousSDXL_v170.safetensors",
+  "resolution": 1024,
+  "batch_size": 1,
+  "num_repeats": 5,
+  "max_train_epochs": 10,
+  "save_every_n_epochs": 1,
+  "network_dim": 16,
+  "network_alpha": 8,
+  "learning_rate": 0.0002,
+  "optimizer_type": "AdamW8bit",
+  "lr_scheduler": "cosine",
+  "lr_warmup_steps": 100,
+  "min_snr_gamma": 5,
+  "mixed_precision": "bf16",
+  "seed": 42,
+  "train_unet_only": true
+}

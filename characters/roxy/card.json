@@ -1,0 +1,32 @@
+{
+  "name": "roxy",
+  "trigger": "ohwx_rxy",
+  "summary": "Young woman with long, wavy, vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, and a fair complexion with prominent freckles on her cheeks, nose, shoulders and chest. She has a curvy, busty figure with large breasts, a narrow waist and soft thighs. Her expression range is wide: shy blushing, surprised, cheerful, flirty. She often wears small stud earrings. The freckles and fiery orange waves are the most recognisable features.",
+  "style": "Semi-realistic anime/manhwa-style digital illustration with clean dark outlines, smooth glossy cel shading and soft highlights on skin and hair. Warm saturated colours, detailed painterly backgrounds, and sometimes comic effects (speed lines, sweatdrops). Proportions are mature and curvy with large eyes.",
+  "outfits": [
+    {
+      "id": "floral_sundress",
+      "description": "White floral-print sundress with thin spaghetti straps, plunging neckline, short skirt with a white bow tie at the side; white sneakers."
+    },
+    {
+      "id": "cream_tank_top",
+      "description": "Cream/beige ribbed sleeveless tank top, worn in a kitchen setting."
+    },
+    {
+      "id": "blue_denim_dress",
+      "description": "Blue sleeveless button-front denim-style dress with a plunging neckline and pleated short skirt; white strappy sandals."
+    },
+    {
+      "id": "striped_tee",
+      "description": "White short-sleeved T-shirt with black horizontal stripes, kitchen setting."
+    },
+    {
+      "id": "red_dress",
+      "description": "Red sleeveless short flared dress with corset-style bodice, lace-up back and bow straps; white socks and white sneakers."
+    }
+  ],
+  "drawing": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size.",
+  "line": "thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair",
+  "noun": "woman",
+  "figure": "The character is an adult woman with a curvy hourglass figure: a large full bust, clearly fuller than average, a narrow waist, rounded hips and soft thighs, all covered by her clothes as described."
+}

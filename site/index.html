@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Персонаж → картинки 4K</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="tabs" role="tablist"><button role="tab" data-tab="pose" aria-selected="true">Генерація</button><button role="tab" data-tab="train" aria-selected="false">Датасети й LoRA</button></div>
+  <button id="now" class="text" title="Показати цю картку" hidden></button>
+  <span class="grow"></span>
+  <span id="money"></span>
+  <select id="history" aria-label="Запуски" hidden></select>
+  <button id="keyOpen" class="line">Ключ fal.ai</button>
+</header>
+<p id="error" class="alert" role="alert" hidden></p>
+<nav id="list" aria-label="Вибір"></nav>
+<main><div id="canvas"><svg aria-hidden="true"></svg></div></main>
+<dialog id="viewer"><div class="bar"><span id="what"></span><button id="zoom" class="text">100 %</button><a id="save" class="button text" download>Завантажити</a><button id="close" class="text">Закрити</button></div><div class="stage"><img alt=""></div></dialog>
+<dialog id="keyBox" aria-labelledby="keyTitle"><form id="keyForm">
+  <h2 id="keyTitle">Ключ fal.ai</h2>
+  <p id="keyNow"></p>
+  <label>Ключ<input id="keyValue" type="password" autocomplete="off" spellcheck="false" placeholder="Вставте ключ сюди"></label>
+  <p>Створити ключ: <a href="https://fal.ai/dashboard/keys" target="_blank" rel="noopener noreferrer">fal.ai/dashboard/keys</a>. Він зберігається лише на цьому комп’ютері, у файлі .env. Готові картинки можна дивитися й без ключа.</p>
+  <p id="keyError" class="wrong" role="alert" hidden></p>
+  <div class="go"><button id="keySave">Зберегти</button><button type="button" id="keyClose" class="text">Закрити</button></div>
+</form></dialog>
+<script src="app.js"></script>
+</body>
+</html>

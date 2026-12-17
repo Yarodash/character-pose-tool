@@ -1,0 +1,109 @@
+{
+ "id": "1217_163152",
+ "pose": "Ракурс знизу: стоїть над камерою, дивиться вниз.",
+ "auto": false,
+ "created": 1797521512.446847,
+ "tries": {
+  "plan": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521512.4513655,
+    "plan": {
+     "shape": "portrait",
+     "outfit": "cream beige ribbed sleeveless tank top",
+     "outfit_uk": "кремовий ребристий топ без рукавів",
+     "place_uk": "затишна тепла кухня вдома",
+     "staging_uk": "Камера внизу дивиться вгору, дівчина стоїть над нею в три чверті, корпус відвернутий, а обличчя з теплою усмішкою нахилене вниз до глядача. Довга шия, легкий вигин спини, одна рука поправляє пасмо волосся, інша вільно опущена з м'яким зап'ястям; кадр по пояс, тож усе виглядає скромно.",
+     "hands_in_view": true,
+     "composition_prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Low-angle view: the camera is low, below her, and looks up at her; she stands above the camera and looks down at it. The framing ends at her waist, her whole head is inside the picture with space above it, and both hands are in view. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. Her body is turned about forty degrees away from the camera, her face is turned back and bowed down toward it, her neck long, her back gently arched, her shoulders and hips tilted in opposite directions. Her right hand hangs relaxed in front of her with a loose wrist and long fingers lying softly side by side. Her left hand is raised, the fingertips tucking a wave of hair behind her ear, the elbow held away from her waist. Both eyes look down into the camera, the eyelids slightly lowered, the eyebrows softly lifted, the mouth in a warm smile with slightly parted lips. She wears a cream beige ribbed sleeveless tank top. Behind her is a softly blurred bright home kitchen with wooden cabinets and a warm ceiling light, in rich middle tones with warm light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+     "klein_prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose. Both eyes look down into the camera, the eyelids slightly lowered, the eyebrows softly lifted, a warm smile with slightly parted lips. One hand tucks a wave of hair behind her ear, the other hangs relaxed with soft fingers. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb."
+    },
+    "usd": 0.0236,
+    "seconds": 16.5
+   }
+  ],
+  "comp": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521528.9844189,
+    "image": "comp_1.png",
+    "size": [
+     832,
+     1248
+    ],
+    "prompt": "Semi-realistic anime and manhwa style digital illustration with clean dark outlines, smooth glossy cel shading, soft highlights on skin and hair, warm saturated colours. Realistic adult proportions, an oval face with a defined jaw and chin, eyes of natural size. Low-angle view: the camera is low, below her, and looks up at her; she stands above the camera and looks down at it. The framing ends at her waist, her whole head is inside the picture with space above it, and both hands are in view. A young woman with long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, fair skin with prominent freckles on her cheeks, nose, shoulders and chest, a curvy figure with a narrow waist, and small stud earrings. Her body is turned about forty degrees away from the camera, her face is turned back and bowed down toward it, her neck long, her back gently arched, her shoulders and hips tilted in opposite directions. Her right hand hangs relaxed in front of her with a loose wrist and long fingers lying softly side by side. Her left hand is raised, the fingertips tucking a wave of hair behind her ear, the elbow held away from her waist. Both eyes look down into the camera, the eyelids slightly lowered, the eyebrows softly lifted, the mouth in a warm smile with slightly parted lips. She wears a cream beige ribbed sleeveless tank top. Behind her is a softly blurred bright home kitchen with wooden cabinets and a warm ceiling light, in rich middle tones with warm light. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb. One person only, no text, no border. Vertical image, aspect ratio 2:3.",
+    "extra": "",
+    "usd": 0.057078014,
+    "seconds": 27.6
+   }
+  ],
+  "check": [
+   {
+    "at": {
+     "comp": 1
+    },
+    "state": "done",
+    "started": 1797521556.5760255,
+    "good": true,
+    "score": 8,
+    "text": "Ракурс знизу видно (стеля, світильник), вона стоїть над камерою і дивиться на глядача; руки й обличчя без дефектів.",
+    "extra": "",
+    "usd": 0.007138,
+    "seconds": 6.2
+   }
+  ],
+  "klein": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521562.7856333,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "seed": 840795645,
+    "prompt": "Replace the woman in the first image with ohwx_rxy: long wavy vivid orange-red hair with parted bangs, large bright blue eyes with long lashes, prominent freckles on her cheeks and nose. Both eyes look down into the camera, the eyelids slightly lowered, the eyebrows softly lifted, a warm smile with slightly parted lips. One hand tucks a wave of hair behind her ear, the other hangs relaxed with soft fingers. She is drawn with thin, delicate dark brown outlines that taper softly, smooth glossy cel shading and soft highlights on skin and hair. The framing is the same as in the first image: the same camera distance and crop, her figure has the same size and stands in the same place, and every part of her body and clothes that is visible there is visible here. Everything else stays exactly as in the first image: the pose, the hands, the clothes, the objects, the light and the background with all its details. Every hand in view is a well-drawn human hand with exactly five separate fingers: four fingers and one thumb.",
+    "of": 1,
+    "usd": 0.14,
+    "blanks": 0,
+    "seconds": 80.3
+   }
+  ],
+  "tone": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521643.1315231,
+    "image": "klein.png",
+    "size": [
+     2560,
+     3840
+    ],
+    "usd": 0,
+    "changed": false,
+    "text": "Не бліда, залишено без змін. Насиченість шкіри 102 % від артів.",
+    "seconds": 1.6
+   }
+  ],
+  "done": [
+   {
+    "at": {},
+    "state": "done",
+    "started": 1797521644.744979,
+    "accepted": true,
+    "image": "klein.png",
+    "seconds": 0.0
+   }
+  ]
+ },
+ "character": "roxy",
+ "lora": "klein_800",
+ "kind": "pose",
+ "list": [],
+ "queued": false
+}
